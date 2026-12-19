@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "noir-signal-grid",
+  "displayName": "赛博朋克",
+  "description": "冷黑网格、流动折线、暗红切角与冰青焦点。公开版的新聊天图标在悬停时播放原生动画。",
+  "version": "1.0.14",
+  "mode": "dark",
+  "css": "theme.css",
+  "design": {
+    "layoutMode": "native-immersive",
+    "backgroundScope": "workspace",
+    "modeReason": "低亮度冷黑布局。",
+    "contrastStrategy": "装饰位于工作区背景，代码及终端面板使用纯色底。",
+    "allowedChanges": [
+      "workspace palette",
+      "decorative grid",
+      "controls",
+      "status indicators"
+    ],
+    "preserve": [
+      "native navigation",
+      "composer actions",
+      "keyboard focus"
+    ],
+    "verificationViewports": [
+      "1440x900",
+      "980x760"
+    ]
+  },
+  "palette": {
+    "canvas": "#080b0e",
+    "surface": "#0c1015",
+    "raised": "#141a21",
+    "text": "#e2edf0",
+    "muted": "#a4bac2",
+    "accent": "#f9ed54",
+    "border": "#33434b",
+    "focus": "#59e4f2",
+    "success": "#76c9a9",
+    "warning": "#f0c46e",
+    "danger": "#ff5960",
+    "terminalBackground": "#090d12",
+    "terminalForeground": "#d2e9ec"
+  },
+  "platforms": [
+    "macos"
+  ],
+  "author": {
+    "name": "Noir Signal"
+  },
+  "skillUrl": "https://codexthemes.ai/SKILL.md"
+}

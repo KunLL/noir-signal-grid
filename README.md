@@ -1,0 +1,43 @@
+# 赛博朋克 · Noir Signal Grid
+
+[English](README.en.md) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.14](https://raw.githubusercontent.com/KunLL/noir-signal-grid/main/dist/noir-signal-grid-1.0.14.codex-theme)
+
+面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。已在 macOS 上验证。
+
+![赛博朋克主题的示例工作区](assets/preview.png)
+
+## 设计
+
+- 红青折线沿网格移动，进入正文区域时变暗。工作时线速是空闲时的三倍，线条密度翻倍，两种状态平滑过渡。
+- 会话刻度、摘要侧栏、左栏、滚动条和输入框采用统一的切角与配色。
+- 支持系统「减少动态效果」设置。
+
+## 安装
+
+在 Codex 对话中粘贴以下提示词。主题 ID 是 `noir-signal-grid`。
+
+```text
+请使用 https://codexthemes.ai/SKILL.md 的官方 $codex-theme-installer，从 CodexThemes 安装「赛博朋克」（noir-signal-grid），并用 $codex-theme-switcher 应用它。如需重启桌面端，请先告诉我。
+```
+
+仓库也提供与 CodexThemes 一致的可安装包。想修改主题时，从 [theme.css](theme.css) 和 [theme.json](theme.json) 开始。要加载本地修改，可让 Codex 通过官方切换器应用这个仓库的本地绝对路径。
+
+## 自定义新聊天 Logo 动画
+
+公开包中的 Logo 沿用 Codex 原生的悬停播放。自动循环需要额外的本机主题加载逻辑，适合个人定制。把下面的提示词发给 Codex，并按需要修改留白和播放方式。
+
+```text
+请基于我本机安装的「赛博朋克」（noir-signal-grid），只调整新聊天页标题左侧的 Logo。
+
+- 图标在切角方框中居中，四周保留约 3 px 留白，播放时也不要贴边。
+- 打开新聊天页就开始完整播放 Codex 原生的悬停动画。播完自然接到下一轮，沿用原生播放器、完整关键帧和播放速度。
+- 开启「减少动态效果」时显示同尺寸的静态图标。
+- 先检查本机主题加载方式。如果只支持 CSS，请保留原生悬停播放，说明为什么无法自动循环。请勿修改 Codex 应用文件。
+- 应用后在本机验证无需悬停即可播放、跨轮衔接和留白。
+```
+
+只想改尺寸时，可以删除自动播放要求，保留「把图标四周留白改为 4 px，继续悬停播放」。
+
+## 致谢
+
+公开版由 Noir Signal 独立实现。早期配色探索参考了 yu 的 [GitHub Noir](https://codexthemes.ai/themes/github-noir)。封面用示例内容渲染。主题由社区制作。
