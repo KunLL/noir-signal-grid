@@ -1,10 +1,12 @@
 # Noir Signal Grid · 赛博朋克
 
-[简体中文](README.md) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.14](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.14/noir-signal-grid-1.0.14.codex-theme)
+[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.14](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.14/noir-signal-grid-1.0.14.codex-theme)
 
 A dark theme for the Codex desktop app. A near-black grid, muted red bevels, icy cyan focus states, and touches of warning yellow draw inspiration from the terminals in Cyberpunk 2077. Verified on macOS.
 
-![Noir Signal Grid in a sample Codex workspace](assets/preview.png)
+[![Noir Signal Grid in a sample Codex workspace](assets/preview.png)](https://kunll.github.io/noir-signal-grid/)
+
+Click the image to open the interactive preview. Press `1–7` to switch scenes and `H` to show or hide the preview bar. Conversations and usage figures are simulated.
 
 ## Design
 
