@@ -1,6 +1,6 @@
 # 赛博朋克 · Noir Signal Grid
 
-[English](README.en.md) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.14](https://raw.githubusercontent.com/KunLL/noir-signal-grid/main/dist/noir-signal-grid-1.0.14.codex-theme)
+[English](README.en.md) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.14](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.14/noir-signal-grid-1.0.14.codex-theme)
 
 面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。已在 macOS 上验证。
 
