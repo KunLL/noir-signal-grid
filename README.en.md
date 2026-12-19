@@ -1,12 +1,14 @@
 # Noir Signal Grid · 赛博朋克
 
-[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [macOS launcher](#macos-launcher) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.15](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/noir-signal-grid-1.0.15.codex-theme)
+[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [macOS launcher](#macos-launcher) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.16](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/noir-signal-grid-1.0.16.codex-theme)
 
 A dark theme for the Codex desktop app. A near-black grid, muted red bevels, icy cyan focus states, and touches of warning yellow draw inspiration from the terminals in Cyberpunk 2077. Verified on macOS.
 
 [![Noir Signal Grid in a sample Codex workspace](assets/preview.png)](https://kunll.github.io/noir-signal-grid/)
 
-Click the image to open the interactive preview. Press `1–7` to switch scenes and `H` to show or hide the preview bar. Conversations and usage figures are simulated.
+[Try the adaptive background](https://kunll.github.io/noir-signal-grid/#flow) · [Add menu](https://kunll.github.io/noir-signal-grid/#plus) · [Slash commands](https://kunll.github.io/noir-signal-grid/#slash) · [Icon gallery](https://kunll.github.io/noir-signal-grid/#icons)
+
+Click the model name in the popover and choose a model. Drag the slider to change reasoning effort. With GPT-6.3 Astra, click `∞` for Persistent. Toggle the activity button in the top bar to compare with idle. Use `1–7` for scenes, `H` for the preview bar, `+` or `/` for composer menus, `⌘K` or `Ctrl+K` for search, and `I` for the icons. The preview uses sample data.
 
 ## Video preview
 
@@ -23,7 +25,10 @@ Click the image to open the interactive preview. Press `1–7` to switch scenes 
 
 ## Design
 
-- Red and cyan traces follow the grid and fade behind the conversation. While Codex is working, they move three times as fast and appear twice as often. The two states crossfade.
+- The selected model and reasoning effort control both the number and speed of moving traces. The preview covers 53 combinations across nine sample models. Higher effort makes the lines denser and faster. They dim behind the conversation.
+- Transitions are smooth and the original idle animation returns when the task ends. In the background preview, 1× means idle. Density refers to the full grid. Both readings describe the animation only.
+- CSS reads the model and effort markers on the composer. No extra script runs. Available settings depend on your Codex installation. Older renderers keep the original idle and working animations.
+- The `+` and `/` menus, dialogs, keycaps, and icons share beveled edges. Ultra and Persistent have distinct color accents. Native macOS context menus stay unchanged.
 - The conversation timeline, summary panel, sidebar, scrollbars, and composer share the same beveled shapes and palette.
 - The theme respects the system Reduce Motion setting.
 
@@ -31,9 +36,9 @@ Click the image to open the interactive preview. Press `1–7` to switch scenes 
 
 <img src="assets/launcher.png" width="72" alt="Noir Signal Grid launcher icon">
 
-[Download the universal macOS ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/Noir-Signal-Grid-Launcher-1.0.15-macOS-universal.zip) · [Source and build instructions](launcher/README.md)
+[Download the universal macOS ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/Noir-Signal-Grid-Launcher-1.0.16-macOS-universal.zip) · [Source and build instructions](launcher/README.md)
 
-Requires macOS 13 or later and a compatible Codex desktop app. The ZIP includes Apple silicon and Intel binaries, the v1.0.15 theme and automatic looping of the native new-chat logo. No separate theme installation or Node.js is required.
+Requires macOS 13 or later and a compatible Codex desktop app. The ZIP includes Apple silicon and Intel binaries, the v1.0.16 theme and automatic looping of the native new-chat logo. No separate theme installation or Node.js is required.
 
 1. Unzip and move `Codex 赛博朋克.app` to Applications. Drag it to the Dock.
 2. Open the new icon. If Codex is already running normally, save your work before accepting a restart.
@@ -66,6 +71,10 @@ Starting with my installed Noir Signal Grid theme (noir-signal-grid), change onl
 ```
 
 For a size-only change, use “Set the logo padding to 4 px and keep hover playback.”
+
+## Editing the background animation
+
+Developers can adjust the mapping in [tools/generate_traces.py](tools/generate_traces.py). Run `python3 tools/generate_traces.py` from the repository root to regenerate the theme and preview CSS. Add `--check` to verify that they match. Installing and using the theme requires no Python.
 
 ## Credits
 

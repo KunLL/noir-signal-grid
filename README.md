@@ -1,12 +1,14 @@
 # 赛博朋克 · Noir Signal Grid
 
-[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.15](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/noir-signal-grid-1.0.15.codex-theme)
+[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.16](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/noir-signal-grid-1.0.16.codex-theme)
 
 面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。已在 macOS 上验证。
 
 [![赛博朋克主题的示例工作区](assets/preview.png)](https://kunll.github.io/noir-signal-grid/)
 
-点击图片进入交互预览。按数字键 `1–7` 切换场景，按 `H` 隐藏或显示预览栏。会话和用量均为示例数据。
+[试用分档背景](https://kunll.github.io/noir-signal-grid/#flow) · [添加菜单](https://kunll.github.io/noir-signal-grid/#plus) · [斜杠命令](https://kunll.github.io/noir-signal-grid/#slash) · [图标预览](https://kunll.github.io/noir-signal-grid/#icons)
+
+在「纯背景」里，点弹窗中的模型名选择模型，拖动滑块调节推理强度。GPT-6.3 Astra 还可以点 `∞` 进入 Persistent。点顶栏「工作中」对比空闲效果。按 `1–7` 切换场景，`H` 显示或隐藏预览栏。按 `+` 或 `/` 打开输入菜单，`⌘K` 或 `Ctrl+K` 搜索，`I` 查看图标。预览使用示例数据。
 
 ## 宣传视频
 
@@ -23,7 +25,10 @@
 
 ## 设计
 
-- 红青折线沿网格移动，进入正文区域时变暗。工作时线速是空闲时的三倍，线条密度翻倍，两种状态平滑过渡。
+- 工作时，模型和推理强度共同控制红青折线的数量和速度。9 个示例模型共 53 种组合。同一模型的强度越高，线条越密、移动越快，经过正文时会变暗。
+- 切换时线条平滑交接，结束任务后恢复原来的空闲动画。「纯背景」以空闲为 1×，显示整幅网格的相对密度和动画速度。数值只描述视觉效果。
+- 主题通过 CSS 读取输入框上的模型和强度标记，无需额外脚本。模型与档位以你的 Codex 为准。较旧的渲染器会沿用工作和空闲两种动画。
+- `+` 和 `/` 菜单、对话框、快捷键与图标采用切角设计。Ultra 和 Persistent 各有独立的颜色标记。macOS 系统右键菜单保持原样。
 - 会话刻度、摘要侧栏、左栏、滚动条和输入框采用统一的切角与配色。
 - 支持系统「减少动态效果」设置。
 
@@ -31,9 +36,9 @@
 
 <img src="assets/launcher.png" width="72" alt="Codex 赛博朋克启动器图标">
 
-[下载 macOS 通用版 ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/Noir-Signal-Grid-Launcher-1.0.15-macOS-universal.zip) · [源码与构建说明](launcher/README.md)
+[下载 macOS 通用版 ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/Noir-Signal-Grid-Launcher-1.0.16-macOS-universal.zip) · [源码与构建说明](launcher/README.md)
 
-支持 macOS 13 及以上，包含 Apple 芯片和 Intel 两种架构。需已安装兼容的 Codex 桌面端。启动器内置 v1.0.15 主题和新聊天 Logo 自动循环，无需另装主题或 Node.js。
+支持 macOS 13 及以上，包含 Apple 芯片和 Intel 两种架构。需已安装兼容的 Codex 桌面端。启动器内置 v1.0.16 主题和新聊天 Logo 自动循环，无需另装主题或 Node.js。
 
 1. 解压后把「Codex 赛博朋克.app」移到「应用程序」，再拖到程序坞。
 2. 从新图标启动。若 Codex 已按普通方式运行，请先保存工作，再选择是否重启。
@@ -66,6 +71,10 @@
 ```
 
 只想改尺寸时，可以删除自动播放要求，保留「把图标四周留白改为 4 px，继续悬停播放」。
+
+## 修改背景动画
+
+开发者可以在 [tools/generate_traces.py](tools/generate_traces.py) 中调整模型、强度与动画的对应关系。在仓库根目录运行 `python3 tools/generate_traces.py` 更新主题和预览中的 CSS，加 `--check` 可检查是否同步。安装和日常使用无需运行它。
 
 ## 致谢
 
