@@ -99,7 +99,8 @@ textarea::placeholder{color:#748d9b}
 [data-composer-home-utility-bar-position]{padding:6px 10px;margin:0 12px;font-size:13px}
 [data-composer-home-utility-bar-position] button{gap:6px;padding:5px 9px}
 [data-testid=home-icon]{cursor:pointer}
-.logo-play .outline{transform-origin:50% 50%;animation:turn 12.01667s cubic-bezier(.75,0,.25,1) infinite}
+/* The parent group places the path origin at the center of the icon. */
+.logo-play .outline{transform-box:view-box;transform-origin:0 0;animation:turn 12.01667s cubic-bezier(.75,0,.25,1) infinite}
 .logo-play .cursor{animation:blink .66666s steps(2) infinite}
 @keyframes turn{0%{transform:rotate(0)}24.965%{transform:rotate(-180deg)}49.93%{transform:rotate(-360deg)}74.895%{transform:rotate(-540deg)}99.86%,100%{transform:rotate(-720deg)}}
 @keyframes blink{from{opacity:1}to{opacity:-1}}
@@ -2211,7 +2212,7 @@ function terminal(){
  return '<section data-codex-terminal="true"><div class="fileHead row">'+icon('terminal')+' zsh <small class="push">night-transit</small>'+btn('rerun','重播测试输出','reset')+'</div><div class="xterm-viewport"><span class="cyan">❯</span> npm test -- routes\n\n<span class="green"> PASS </span> tests/routes.test.ts\n<span class="dim"> ├─</span> Route continuity        <span class="green">6 passed</span>\n<span class="dim"> ├─</span> Interchange markers     <span class="green">4 passed</span>\n<span class="dim"> └─</span> SVG export              <span class="green">2 passed</span>\n\n<span class="green">Tests   12 passed</span> <span class="dim">· 184 ms</span>\n<span class="cyan">❯</span> <span class="blink"></span></div></section>'
 }
 function home(){
- return '<div id="welcome"><div data-testid="home-icon" role="button" tabindex="0" title="播放 Logo 动画" aria-label="播放 Logo 动画"><svg viewBox="-44 -44 88 88" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path class="outline" stroke-width="4.92" d="M-5.59-40Q2.34-40 8.94-33.39C23-38 38-25 33.39-8.94C45 2 41 20 24.44 24.44C20 41 2 45-8.94 33.39C-23 38-38 25-33.39 8.94C-45-2-41-20-24.44-24.44Q-20-40-5.59-40Z"/><path stroke-width="5.74" d="M-19.5-11.7L-13 0-19.5 12.4"/><path class="cursor" stroke-width="5.74" d="M3 12H19"/></svg></div><h1 data-feature="game-source" class="heading-xl">我们要构建什么？</h1></div>'+
+ return '<div id="welcome"><div data-testid="home-icon" role="button" tabindex="0" title="播放 Logo 动画" aria-label="播放 Logo 动画"><svg viewBox="0 0 88 88" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(44 44)"><path class="outline" stroke-width="4.92" d="M-5.59-40Q2.34-40 8.94-33.39C23-38 38-25 33.39-8.94C45 2 41 20 24.44 24.44Q20 40 5.59 40Q-2.34 40-8.94 33.39C-23 38-38 25-33.39 8.94C-45-2-41-20-24.44-24.44Q-20-40-5.59-40Z"/><path stroke-width="5.74" d="M-19.5-11.7L-13 0-19.5 12.4"/><path class="cursor" stroke-width="5.74" d="M3 12H19"/></g></svg></div><h1 data-feature="game-source" class="heading-xl">我们要构建什么？</h1></div>'+
  '<button class="dim row" title="点击切换悬停播放与自动循环" id="logoMode" data-do="loop">'+icon('reset',14)+(loop?'本机演示 · 自动循环':'公开版 · 悬停播放')+'</button>'
 }
 function setupLogo(){

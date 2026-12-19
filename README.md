@@ -11,14 +11,14 @@
 ## 宣传视频
 
 <p align="center">
-  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-zh.mp4">
+  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-zh.mp4?v=2">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/preview-zh.jpg">
       <img src="assets/preview-zh.gif" width="384" alt="赛博朋克主题中文版宣传片，展示动态网格、会话回溯和推理滑块">
     </picture>
   </a>
   <br>
-  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-zh.mp4">▶ 播放中文版完整视频（24 秒，含音乐）</a>
+  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-zh.mp4?v=2">▶ 播放中文版完整视频（24 秒，含音乐）</a>
 </p>
 
 ## 设计

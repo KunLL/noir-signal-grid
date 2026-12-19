@@ -11,14 +11,14 @@ Click the image to open the interactive preview. Press `1–7` to switch scenes 
 ## Video preview
 
 <p align="center">
-  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-en.mp4">
+  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-en.mp4?v=2">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/preview-en.jpg">
       <img src="assets/preview-en.gif" width="384" alt="Noir Signal Grid trailer showing the animated grid, message history, and reasoning slider">
     </picture>
   </a>
   <br>
-  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-en.mp4">▶ Watch the full English trailer (24 seconds, with music)</a>
+  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-en.mp4?v=2">▶ Watch the full English trailer (24 seconds, with music)</a>
 </p>
 
 ## Design
