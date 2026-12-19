@@ -1,6 +1,6 @@
 # 赛博朋克 · Noir Signal Grid
 
-[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.15](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/noir-signal-grid-1.0.15.codex-theme)
+[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.15](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/noir-signal-grid-1.0.15.codex-theme)
 
 面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。已在 macOS 上验证。
 
@@ -27,7 +27,21 @@
 - 会话刻度、摘要侧栏、左栏、滚动条和输入框采用统一的切角与配色。
 - 支持系统「减少动态效果」设置。
 
-## 安装
+## macOS 启动器
+
+<img src="assets/launcher.png" width="72" alt="Codex 赛博朋克启动器图标">
+
+[下载 macOS 通用版 ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/Noir-Signal-Grid-Launcher-1.0.15-macOS-universal.zip) · [源码与构建说明](launcher/README.md)
+
+支持 macOS 13 及以上，包含 Apple 芯片和 Intel 两种架构。需已安装兼容的 Codex 桌面端。启动器内置 v1.0.15 主题和新聊天 Logo 自动循环，无需另装主题或 Node.js。
+
+1. 解压后把「Codex 赛博朋克.app」移到「应用程序」，再拖到程序坞。
+2. 从新图标启动。若 Codex 已按普通方式运行，请先保存工作，再选择是否重启。
+3. 如要恢复默认外观，完全退出桌面端后从原图标打开。卸载时删除启动器即可。
+
+启动器加载完即退出。桌面端运行期间会在 `127.0.0.1:9335` 开放调试接口，其他本机进程也可能通过它读取或控制页面。仅在信任的电脑上使用。ZIP 内的应用采用本地签名，未经 Apple 公证。若 macOS 阻止打开，可按上面的源码说明自行构建。
+
+## 通过 CodexThemes 安装
 
 在 Codex 对话中粘贴以下提示词。主题 ID 是 `noir-signal-grid`。
 
@@ -39,7 +53,7 @@
 
 ## 自定义新聊天 Logo 动画
 
-公开包中的 Logo 沿用 Codex 原生的悬停播放。自动循环需要额外的本机主题加载逻辑，适合个人定制。把下面的提示词发给 Codex，并按需要修改留白和播放方式。
+通过 CodexThemes 安装时，Logo 沿用 Codex 原生的悬停播放。自动循环需要额外的本机主题加载逻辑，适合个人定制。把下面的提示词发给 Codex，并按需要修改留白和播放方式。
 
 ```text
 请基于我本机安装的「赛博朋克」（noir-signal-grid），只调整新聊天页标题左侧的 Logo。
