@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "noir-signal-grid",
   "displayName": "赛博朋克",
-  "description": "冷黑网格、流动折线、暗红切角与冰青焦点。公开版的新聊天图标在悬停时播放原生动画。",
-  "version": "1.0.14",
+  "description": "冷黑网格、流动折线、暗红切角与冰青焦点。公开版的新聊天图标在悬停时播放原生动画。  GitHub 仓库 https://github.com/KunLL/noir-signal-grid  ·  在线预览 https://kunll.github.io/noir-signal-grid/",
+  "version": "1.0.15",
   "mode": "dark",
   "css": "theme.css",
   "design": {
