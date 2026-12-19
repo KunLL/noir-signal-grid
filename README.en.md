@@ -1,12 +1,25 @@
 # Noir Signal Grid · 赛博朋克
 
-[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.15](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/noir-signal-grid-1.0.15.codex-theme)
+[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.15](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/noir-signal-grid-1.0.15.codex-theme)
 
 A dark theme for the Codex desktop app. A near-black grid, muted red bevels, icy cyan focus states, and touches of warning yellow draw inspiration from the terminals in Cyberpunk 2077. Verified on macOS.
 
 [![Noir Signal Grid in a sample Codex workspace](assets/preview.png)](https://kunll.github.io/noir-signal-grid/)
 
 Click the image to open the interactive preview. Press `1–7` to switch scenes and `H` to show or hide the preview bar. Conversations and usage figures are simulated.
+
+## Video preview
+
+<p align="center">
+  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-en.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/preview-en.jpg">
+      <img src="assets/preview-en.gif" width="384" alt="Noir Signal Grid trailer showing the animated grid, message history, and reasoning slider">
+    </picture>
+  </a>
+  <br>
+  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-en.mp4">▶ Watch the full English trailer (24 seconds, with music)</a>
+</p>
 
 ## Design
 

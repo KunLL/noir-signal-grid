@@ -1,12 +1,25 @@
 # 赛博朋克 · Noir Signal Grid
 
-[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.15](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/noir-signal-grid-1.0.15.codex-theme)
+[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.15](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.15/noir-signal-grid-1.0.15.codex-theme)
 
 面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。已在 macOS 上验证。
 
 [![赛博朋克主题的示例工作区](assets/preview.png)](https://kunll.github.io/noir-signal-grid/)
 
 点击图片进入交互预览。按数字键 `1–7` 切换场景，按 `H` 隐藏或显示预览栏。会话和用量均为示例数据。
+
+## 宣传视频
+
+<p align="center">
+  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-zh.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/preview-zh.jpg">
+      <img src="assets/preview-zh.gif" width="384" alt="赛博朋克主题中文版宣传片，展示动态网格、会话回溯和推理滑块">
+    </picture>
+  </a>
+  <br>
+  <a href="https://kunll.github.io/noir-signal-grid/videos/Noir-Signal-Grid-zh.mp4">▶ 播放中文版完整视频（24 秒，含音乐）</a>
+</p>
 
 ## 设计
 
