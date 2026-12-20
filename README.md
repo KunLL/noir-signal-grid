@@ -1,8 +1,8 @@
 # 赛博朋克 · Noir Signal Grid
 
-[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.16](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/noir-signal-grid-1.0.16.codex-theme)
+[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [Windows 启动快捷方式](#windows-启动快捷方式) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.16](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/noir-signal-grid-1.0.16.codex-theme)
 
-面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。已在 macOS 上验证。
+面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。支持 macOS 和 Windows。
 
 [![赛博朋克主题的示例工作区](assets/preview.png)](https://kunll.github.io/noir-signal-grid/)
 
@@ -45,6 +45,21 @@
 3. 如要恢复默认外观，完全退出桌面端后从原图标打开。卸载时删除启动器即可。
 
 启动器加载完即退出。桌面端运行期间会在 `127.0.0.1:9335` 开放调试接口，其他本机进程也可能通过它读取或控制页面。仅在信任的电脑上使用。ZIP 内的应用采用本地签名，未经 Apple 公证。若 macOS 阻止打开，可按上面的源码说明自行构建。
+
+## Windows 启动快捷方式
+
+需要 Microsoft Store 版 Codex 桌面端、Node.js 24 LTS，以及 [CodexThemes 切换器](https://github.com/codexthemes/skills/tree/main/skills/codex-theme-switcher)。已在 Windows 上用 Codex `26.1215.5372.0` 验证主题加载。
+
+1. 尚未安装切换器时，在 PowerShell 运行 `npx.cmd skills add codexthemes/skills --skill codex-theme-switcher -g -a codex`。
+2. 克隆仓库，在仓库根目录运行安装脚本。
+
+   ```powershell
+   powershell.exe -NoProfile -File .\launcher\windows\Install.ps1
+   ```
+
+3. 完全退出普通启动的 Codex，双击桌面的 **Codex 赛博朋克**。再次点击会打开已加载主题的窗口。
+
+[安装脚本](launcher/windows/Install.ps1)会把主题放入用户主题库，并用项目图标创建快捷方式。Windows 版保留新聊天 Logo 的原生悬停动画。主题会话期间，本机应用可能访问调试接口，仅在信任的电脑上使用。恢复默认外观时，完全退出后从普通图标打开 Codex。
 
 ## 通过 CodexThemes 安装
 

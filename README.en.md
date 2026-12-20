@@ -1,8 +1,8 @@
 # Noir Signal Grid · 赛博朋克
 
-[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [macOS launcher](#macos-launcher) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.16](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/noir-signal-grid-1.0.16.codex-theme)
+[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [macOS launcher](#macos-launcher) · [Windows shortcut](#windows-shortcut) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.16](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/noir-signal-grid-1.0.16.codex-theme)
 
-A dark theme for the Codex desktop app. A near-black grid, muted red bevels, icy cyan focus states, and touches of warning yellow draw inspiration from the terminals in Cyberpunk 2077. Verified on macOS.
+A dark theme for the Codex desktop app on macOS and Windows. A near-black grid, muted red bevels, icy cyan focus states, and touches of warning yellow draw inspiration from the terminals in Cyberpunk 2077.
 
 [![Noir Signal Grid in a sample Codex workspace](assets/preview.png)](https://kunll.github.io/noir-signal-grid/)
 
@@ -45,6 +45,21 @@ Requires macOS 13 or later and a compatible Codex desktop app. The ZIP includes 
 3. To return to the default appearance, fully quit the desktop app and use its original icon. Delete the launcher to uninstall it.
 
 The launcher exits after applying the theme. The desktop app keeps a debugging endpoint open on `127.0.0.1:9335` until it quits. Other local processes may be able to read or control app pages through it. Use only on a trusted Mac. The app is ad hoc signed and has not been notarized by Apple. If macOS blocks it, you can build from source using the instructions above.
+
+## Windows shortcut
+
+Requires the Microsoft Store edition of Codex, Node.js 24 LTS, and the [CodexThemes switcher](https://github.com/codexthemes/skills/tree/main/skills/codex-theme-switcher). Theme loading was verified with Codex `26.1215.5372.0` on Windows.
+
+1. If needed, install the switcher in PowerShell with `npx.cmd skills add codexthemes/skills --skill codex-theme-switcher -g -a codex`.
+2. Clone this repository and run the installer from the repository root.
+
+   ```powershell
+   powershell.exe -NoProfile -File .\launcher\windows\Install.ps1
+   ```
+
+3. Fully quit any normally launched Codex session and double-click **Codex 赛博朋克** on the desktop. Click the shortcut again to bring the themed window forward.
+
+The [installer](launcher/windows/Install.ps1) adds the theme to your user library and creates the desktop shortcut with the project's icon. The new-chat logo uses Codex's native hover animation on Windows. Local processes may be able to access the debugging endpoint during the themed session. Use the shortcut on a trusted PC. To restore the default appearance, fully quit Codex and open its original icon.
 
 ## Install via CodexThemes
 

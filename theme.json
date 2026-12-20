@@ -43,7 +43,8 @@
     "terminalForeground": "#d2e9ec"
   },
   "platforms": [
-    "macos"
+    "macos",
+    "windows"
   ],
   "author": {
     "name": "Noir Signal"
