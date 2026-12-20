@@ -38,20 +38,29 @@ try {
     }
     if (!$hasLock) { return }
 
-    $nodePath = (Get-Command node.exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1).Source
-    if (!$nodePath -or (& $nodePath -p "process.versions.node.split('.')[0]") -ne '24') {
-        throw '请安装 Node.js 24 LTS，并确认 PowerShell 能找到它。'
-    }
-    $codexRoot = $env:CODEX_HOME
-    if ([string]::IsNullOrWhiteSpace($codexRoot)) {
-        $codexRoot = Join-Path $env:USERPROFILE '.codex'
-    }
-    $switcherPath = @(
-        (Join-Path $codexRoot 'skills\codex-theme-switcher\scripts\switch-theme.ts')
-        (Join-Path $env:USERPROFILE '.agents\skills\codex-theme-switcher\scripts\switch-theme.ts')
-    ) | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1
-    if (!$switcherPath) {
-        throw '找不到已安装的 CodexThemes 主题切换器。'
+    $launcherRuntime = Join-Path $PSScriptRoot 'runtime'
+    if (Test-Path -LiteralPath $launcherRuntime -PathType Container) {
+        $nodePath = Join-Path $launcherRuntime 'node.exe'
+        $switcherPath = Join-Path $launcherRuntime 'codexthemes\switch-theme.ts'
+        if (!(Test-Path -LiteralPath $nodePath -PathType Leaf) -or !(Test-Path -LiteralPath $switcherPath -PathType Leaf)) {
+            throw '启动器的运行时文件不完整。请重新运行 Install.cmd。'
+        }
+    } else {
+        $nodePath = (Get-Command node.exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1).Source
+        if (!$nodePath -or (& $nodePath -p "process.versions.node.split('.')[0]") -ne '24') {
+            throw '请安装 Node.js 24 LTS，并确认 PowerShell 能找到它。'
+        }
+        $codexRoot = $env:CODEX_HOME
+        if ([string]::IsNullOrWhiteSpace($codexRoot)) {
+            $codexRoot = Join-Path $env:USERPROFILE '.codex'
+        }
+        $switcherPath = @(
+            (Join-Path $codexRoot 'skills\codex-theme-switcher\scripts\switch-theme.ts')
+            (Join-Path $env:USERPROFILE '.agents\skills\codex-theme-switcher\scripts\switch-theme.ts')
+        ) | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1
+        if (!$switcherPath) {
+            throw '找不到已安装的 CodexThemes 主题切换器。'
+        }
     }
 
     $status = Invoke-NoirThemeSwitcher status

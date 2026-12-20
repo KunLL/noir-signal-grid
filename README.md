@@ -48,18 +48,16 @@
 
 ## Windows 启动快捷方式
 
-需要 Microsoft Store 版 Codex 桌面端、Node.js 24 LTS，以及 [CodexThemes 切换器](https://github.com/codexthemes/skills/tree/main/skills/codex-theme-switcher)。已在 Windows 上用 Codex `26.1215.5372.0` 验证主题加载。
+[下载 Windows ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/Noir-Signal-Grid-Launcher-1.0.16-Windows.zip) · [校验值](https://github.com/KunLL/noir-signal-grid/releases/tag/v1.0.16) · [打包说明](launcher/README.md#windows-打包--windows-build)
 
-1. 尚未安装切换器时，在 PowerShell 运行 `npx.cmd skills add codexthemes/skills --skill codex-theme-switcher -g -a codex`。
-2. 克隆仓库，在仓库根目录运行安装脚本。
+需要 Microsoft Store 版 Codex 桌面端。ZIP 包含 x64 和 ARM64 运行时、主题及 CodexThemes 切换器。已在 Windows x64 上用 Codex `26.1215.5372.0` 验证主题加载。
 
-   ```powershell
-   powershell.exe -NoProfile -File .\launcher\windows\Install.ps1
-   ```
+1. 核对 Release 上的 SHA-256，解压 ZIP，双击 `Install.cmd`。
+2. 完全退出普通启动的 Codex，双击桌面的 **Codex 赛博朋克**。再次点击会打开已加载主题的窗口。
 
-3. 完全退出普通启动的 Codex，双击桌面的 **Codex 赛博朋克**。再次点击会打开已加载主题的窗口。
+如果 Windows 标记了已核对的 ZIP，可在文件属性中选择「解除锁定」后重新解压。请遵守设备的脚本执行策略。安装脚本会把主题放入用户主题库，并用项目图标创建快捷方式。
 
-[安装脚本](launcher/windows/Install.ps1)会把主题放入用户主题库，并用项目图标创建快捷方式。Windows 版保留新聊天 Logo 的原生悬停动画。主题会话期间，本机应用可能访问调试接口，仅在信任的电脑上使用。恢复默认外观时，完全退出后从普通图标打开 Codex。
+Windows 版保留新聊天 Logo 的原生悬停动画。主题会话期间，本机应用可能访问调试接口，仅在信任的电脑上使用。恢复默认外观时，完全退出后从普通图标打开 Codex。
 
 ## 通过 CodexThemes 安装
 

@@ -1,6 +1,6 @@
-# Codex 赛博朋克 · macOS Launcher
+# Codex 赛博朋克 · Launchers
 
-[中文使用说明](../README.md#macos-启动器) · [English instructions](../README.en.md#macos-launcher)
+[macOS 中文](../README.md#macos-启动器) · [macOS English](../README.en.md#macos-launcher) · [Windows 中文](../README.md#windows-启动快捷方式) · [Windows English](../README.en.md#windows-shortcut)
 
 ## 从源码构建
 
@@ -28,3 +28,17 @@ The test extracts the ZIP, verifies the signature, architectures and resources, 
 - `theme.js` 复用桌面端的原生动画播放器。应用升级若改变了播放器或页面结构，自动循环或样式可能失效。
 
 The launcher checks that the desktop process owns the local endpoint, asks before restarting an existing session and exits after applying the theme. It targets current app pages on `127.0.0.1:9335`. Run it again if a new window needs styling. Updates to the desktop app can change the page structure or the native player and affect styling or autoplay.
+
+## Windows 打包 · Windows build
+
+在 Windows 的 PowerShell 中从仓库根目录运行。脚本会下载并校验固定版本的 Node.js 和 CodexThemes 源码，输出 ZIP 到 `launcher/build/`。
+
+Run this from the repository root in PowerShell on Windows. The script downloads and verifies pinned Node.js binaries and CodexThemes sources, then writes the ZIP to `launcher/build/`.
+
+```powershell
+.\launcher\windows\Build.ps1
+```
+
+从源码直接安装时，先安装 Node.js 24 LTS 和 [CodexThemes 切换器](https://github.com/codexthemes/skills/tree/main/skills/codex-theme-switcher)，再运行 `powershell.exe -NoProfile -File .\launcher\windows\Install.ps1`。
+
+For an install directly from source, install Node.js 24 LTS and the [CodexThemes switcher](https://github.com/codexthemes/skills/tree/main/skills/codex-theme-switcher), then run `powershell.exe -NoProfile -File .\launcher\windows\Install.ps1`.

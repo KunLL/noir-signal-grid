@@ -48,18 +48,16 @@ The launcher exits after applying the theme. The desktop app keeps a debugging e
 
 ## Windows shortcut
 
-Requires the Microsoft Store edition of Codex, Node.js 24 LTS, and the [CodexThemes switcher](https://github.com/codexthemes/skills/tree/main/skills/codex-theme-switcher). Theme loading was verified with Codex `26.1215.5372.0` on Windows.
+[Download the Windows ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/Noir-Signal-Grid-Launcher-1.0.16-Windows.zip) · [Checksum](https://github.com/KunLL/noir-signal-grid/releases/tag/v1.0.16) · [Build instructions](launcher/README.md#windows-打包--windows-build)
 
-1. If needed, install the switcher in PowerShell with `npx.cmd skills add codexthemes/skills --skill codex-theme-switcher -g -a codex`.
-2. Clone this repository and run the installer from the repository root.
+Requires the Microsoft Store edition of Codex. The ZIP includes x64 and ARM64 runtimes, the theme, and the CodexThemes switcher. Theme loading was verified with Codex `26.1215.5372.0` on Windows x64.
 
-   ```powershell
-   powershell.exe -NoProfile -File .\launcher\windows\Install.ps1
-   ```
+1. Verify the SHA-256 on the release page, extract the ZIP and double-click `Install.cmd`.
+2. Fully quit any normally launched Codex session and double-click **Codex 赛博朋克** on the desktop. Click the shortcut again to bring the themed window forward.
 
-3. Fully quit any normally launched Codex session and double-click **Codex 赛博朋克** on the desktop. Click the shortcut again to bring the themed window forward.
+If Windows marks the verified ZIP as downloaded, use **Unblock** in its Properties before extracting again and follow your device's script execution policy. The installer adds the theme to your user library and creates the desktop shortcut with the project's icon.
 
-The [installer](launcher/windows/Install.ps1) adds the theme to your user library and creates the desktop shortcut with the project's icon. The new-chat logo uses Codex's native hover animation on Windows. Local processes may be able to access the debugging endpoint during the themed session. Use the shortcut on a trusted PC. To restore the default appearance, fully quit Codex and open its original icon.
+The new-chat logo uses Codex's native hover animation on Windows. Local processes may be able to access the debugging endpoint during the themed session. Use the shortcut on a trusted PC. To restore the default appearance, fully quit Codex and open its original icon.
 
 ## Install via CodexThemes
 
