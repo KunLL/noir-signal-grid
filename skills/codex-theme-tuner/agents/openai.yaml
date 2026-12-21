@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 桌面主题调校"
+  short_description: "从截图定位控件、重绘图标和调试动效，核对实机、预览与发布包"
+  default_prompt: "使用 $codex-theme-tuner，根据我提供的截图和当前主题定位样式问题，修复同类控件并验证效果。"

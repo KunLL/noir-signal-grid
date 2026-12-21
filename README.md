@@ -1,6 +1,6 @@
 # 赛博朋克 · Noir Signal Grid
 
-[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [Windows 启动快捷方式](#windows-启动快捷方式) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.17](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/noir-signal-grid-1.0.17.codex-theme)
+[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [Windows 启动快捷方式](#windows-启动快捷方式) · [主题调校 Skill](#主题调校-skill) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.17](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/noir-signal-grid-1.0.17.codex-theme)
 
 面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。支持 macOS 和 Windows。
 
@@ -69,6 +69,30 @@ Windows 版保留新聊天 Logo 的原生悬停动画。主题会话期间，本
 ```
 
 仓库也提供与 CodexThemes 一致的可安装包。想修改主题时，从 [theme.css](theme.css) 和 [theme.json](theme.json) 开始。要加载本地修改，可让 Codex 通过官方切换器应用这个仓库的本地绝对路径。
+
+## 主题调校 Skill
+
+只想使用主题可以跳过这一步。[codex-theme-tuner](skills/codex-theme-tuner/SKILL.md) 可以根据截图定位样式问题，调整图标、菜单和动效，核对主题源码、HTML 预览和安装包。
+
+**安装**　把下面这句话发给 Codex。
+
+```text
+请用 $skill-installer 从 https://github.com/KunLL/noir-signal-grid/tree/main/skills/codex-theme-tuner 安装 codex-theme-tuner
+```
+
+手动安装时，把 [codex-theme-tuner 整个目录](skills/codex-theme-tuner) 复制到 `$CODEX_HOME/skills/`，默认路径为 `~/.codex/skills/codex-theme-tuner/SKILL.md`。已有同名目录时，先备份自己的修改。
+
+**按截图调图标**　安装后，下一条消息就可以用 `$codex-theme-tuner`。打开本地主题项目，附上截图并发送以下提示词。
+
+```text
+用 $codex-theme-tuner 改进截图里的 PR 图标，让草稿、已关闭和已合并三种状态在 14 px 和 16 px 下都能区分。先给我对照预览，暂不应用或发布。
+```
+
+**检查预览**　在本仓库根目录打开 Codex，发送以下提示词。
+
+```text
+用 $codex-theme-tuner 检查 docs/index.html 内嵌的主题样式和 theme.css 是否一致。只报告差异，不修改文件。
+```
 
 ## 自定义新聊天 Logo 动画
 

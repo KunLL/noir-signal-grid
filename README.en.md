@@ -1,6 +1,6 @@
 # Noir Signal Grid · 赛博朋克
 
-[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [macOS launcher](#macos-launcher) · [Windows shortcut](#windows-shortcut) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.17](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/noir-signal-grid-1.0.17.codex-theme)
+[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [macOS launcher](#macos-launcher) · [Windows shortcut](#windows-shortcut) · [Theme tuning skill](#theme-tuning-skill) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.17](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/noir-signal-grid-1.0.17.codex-theme)
 
 A dark theme for the Codex desktop app on macOS and Windows. A near-black grid, muted red bevels, icy cyan focus states, and touches of warning yellow draw inspiration from the terminals in Cyberpunk 2077.
 
@@ -69,6 +69,30 @@ Use the official $codex-theme-installer from https://codexthemes.ai/SKILL.md to 
 ```
 
 This repository also contains the same installable package published on CodexThemes. To edit the theme, start with [theme.css](theme.css) and [theme.json](theme.json). Ask Codex to apply the absolute path of your local checkout with the official switcher.
+
+## Theme tuning skill
+
+You can skip this step if you just want to use the theme. [codex-theme-tuner](skills/codex-theme-tuner/SKILL.md) helps you diagnose styling issues from screenshots, refine icons, menus and animations, and check that the HTML preview and install package match the theme source. The skill files are in Chinese. You can use English prompts.
+
+**Install** this optional skill by sending the following prompt to Codex.
+
+```text
+Use $skill-installer to install codex-theme-tuner from https://github.com/KunLL/noir-signal-grid/tree/main/skills/codex-theme-tuner
+```
+
+For a manual install, copy the [entire codex-theme-tuner folder](skills/codex-theme-tuner) into `$CODEX_HOME/skills/`. The default entry point is `~/.codex/skills/codex-theme-tuner/SKILL.md`. Back up any local edits before replacing an existing copy.
+
+**Refine icons from a screenshot.** You can use `$codex-theme-tuner` in your next message after installation. Open your local theme project, attach a screenshot and send this prompt.
+
+```text
+Use $codex-theme-tuner to make the draft, closed and merged PR icons in my screenshot distinguishable at 14 px and 16 px. Show a side-by-side preview first. Hold off on applying or publishing changes.
+```
+
+**Check the preview.** Open Codex at the root of this repository and send this prompt.
+
+```text
+Use $codex-theme-tuner to compare the theme CSS embedded in docs/index.html with theme.css. Report any differences without editing files.
+```
 
 ## Customize the new-chat logo animation
 
