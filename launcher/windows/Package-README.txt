@@ -21,5 +21,5 @@ Windows setup
 The theme uses a local debugging port during a themed session. Other local
 processes may be able to access it. Use the launcher on a trusted computer.
 
-Release https://github.com/KunLL/noir-signal-grid/releases/tag/v1.0.16
+Release https://github.com/KunLL/noir-signal-grid/releases/tag/v1.0.17
 Third-party licenses and notices are in runtime/.

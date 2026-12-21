@@ -1,6 +1,6 @@
 # 赛博朋克 · Noir Signal Grid
 
-[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [Windows 启动快捷方式](#windows-启动快捷方式) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.16](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/noir-signal-grid-1.0.16.codex-theme)
+[English](README.en.md) · [在线预览](https://kunll.github.io/noir-signal-grid/) · [宣传视频](#宣传视频) · [macOS 启动器](#macos-启动器) · [Windows 启动快捷方式](#windows-启动快捷方式) · [CodexThemes 原条目](https://codexthemes.ai/themes/noir-signal-grid) · [下载 v1.0.17](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/noir-signal-grid-1.0.17.codex-theme)
 
 面向 Codex 桌面端的暗色主题。冷黑网格、暗红切角、冰青焦点和少量警戒黄，灵感来自《赛博朋克 2077》的终端界面。支持 macOS 和 Windows。
 
@@ -28,7 +28,8 @@
 - 工作时，模型和推理强度共同控制红青折线的数量和速度。9 个示例模型共 53 种组合。同一模型的强度越高，线条越密、移动越快，经过正文时会变暗。
 - 切换时线条平滑交接，结束任务后恢复原来的空闲动画。「纯背景」以空闲为 1×，显示整幅网格的相对密度和动画速度。数值只描述视觉效果。
 - 主题通过 CSS 读取输入框上的模型和强度标记，无需额外脚本。模型与档位以你的 Codex 为准。较旧的渲染器会沿用工作和空闲两种动画。
-- `+` 和 `/` 菜单、对话框、快捷键与图标采用切角设计。Ultra 和 Persistent 各有独立的颜色标记。macOS 系统右键菜单保持原样。
+- [图标预览](https://kunll.github.io/noir-signal-grid/#icons)收录 103 个原创图标母版。分支与合并用不同方向的曲线区分，PR 检查沿用 Codex 的实时标记。聊天入口使用收发弧线与声纹。
+- `+` 和 `/` 菜单、对话框与快捷键采用切角设计。Ultra 和 Persistent 各有独立的颜色标记。macOS 系统右键菜单保持原样。
 - 会话刻度、摘要侧栏、左栏、滚动条和输入框采用统一的切角与配色。
 - 支持系统「减少动态效果」设置。
 
@@ -36,9 +37,9 @@
 
 <img src="assets/launcher.png" width="72" alt="Codex 赛博朋克启动器图标">
 
-[下载 macOS 通用版 ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/Noir-Signal-Grid-Launcher-1.0.16-macOS-universal.zip) · [源码与构建说明](launcher/README.md)
+[下载 macOS 通用版 ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/Noir-Signal-Grid-Launcher-1.0.17-macOS-universal.zip) · [源码与构建说明](launcher/README.md)
 
-支持 macOS 13 及以上，包含 Apple 芯片和 Intel 两种架构。需已安装兼容的 Codex 桌面端。启动器内置 v1.0.16 主题和新聊天 Logo 自动循环，无需另装主题或 Node.js。
+支持 macOS 13 及以上，包含 Apple 芯片和 Intel 两种架构。需已安装兼容的 Codex 桌面端。启动器内置 v1.0.17 主题和新聊天 Logo 自动循环，无需另装主题或 Node.js。
 
 1. 解压后把「Codex 赛博朋克.app」移到「应用程序」，再拖到程序坞。
 2. 从新图标启动。若 Codex 已按普通方式运行，请先保存工作，再选择是否重启。
@@ -48,9 +49,9 @@
 
 ## Windows 启动快捷方式
 
-[下载 Windows ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/Noir-Signal-Grid-Launcher-1.0.16-Windows.zip) · [校验值](https://github.com/KunLL/noir-signal-grid/releases/tag/v1.0.16) · [打包说明](launcher/README.md#windows-打包--windows-build)
+[下载 Windows ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/Noir-Signal-Grid-Launcher-1.0.17-Windows.zip) · [校验值](https://github.com/KunLL/noir-signal-grid/releases/tag/v1.0.17) · [打包说明](launcher/README.md#windows-打包--windows-build)
 
-需要 Microsoft Store 版 Codex 桌面端。ZIP 包含 x64 和 ARM64 运行时、主题及 CodexThemes 切换器。已在 Windows x64 上用 Codex `26.1215.5372.0` 验证主题加载。
+需要 Microsoft Store 版 Codex 桌面端。ZIP 包含 x64 和 ARM64 运行时、主题及 CodexThemes 切换器。此前已在 Windows x64 上用 Codex `26.1215.5372.0` 验证启动器加载主题。v1.0.17 已核对包内文件，尚未在 Windows 上复测。
 
 1. 核对 Release 上的 SHA-256，解压 ZIP，双击 `Install.cmd`。
 2. 完全退出普通启动的 Codex，双击桌面的 **Codex 赛博朋克**。再次点击会打开已加载主题的窗口。

@@ -1,6 +1,6 @@
 # Noir Signal Grid · 赛博朋克
 
-[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [macOS launcher](#macos-launcher) · [Windows shortcut](#windows-shortcut) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.16](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/noir-signal-grid-1.0.16.codex-theme)
+[简体中文](README.md) · [Live preview](https://kunll.github.io/noir-signal-grid/) · [Video](#video-preview) · [macOS launcher](#macos-launcher) · [Windows shortcut](#windows-shortcut) · [CodexThemes listing](https://codexthemes.ai/themes/noir-signal-grid) · [Download v1.0.17](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/noir-signal-grid-1.0.17.codex-theme)
 
 A dark theme for the Codex desktop app on macOS and Windows. A near-black grid, muted red bevels, icy cyan focus states, and touches of warning yellow draw inspiration from the terminals in Cyberpunk 2077.
 
@@ -28,7 +28,8 @@ Click the model name in the popover and choose a model. Drag the slider to chang
 - The selected model and reasoning effort control both the number and speed of moving traces. The preview covers 53 combinations across nine sample models. Higher effort makes the lines denser and faster. They dim behind the conversation.
 - Transitions are smooth and the original idle animation returns when the task ends. In the background preview, 1× means idle. Density refers to the full grid. Both readings describe the animation only.
 - CSS reads the model and effort markers on the composer. No extra script runs. Available settings depend on your Codex installation. Older renderers keep the original idle and working animations.
-- The `+` and `/` menus, dialogs, keycaps, and icons share beveled edges. Ultra and Persistent have distinct color accents. Native macOS context menus stay unchanged.
+- The [icon gallery](https://kunll.github.io/noir-signal-grid/#icons) includes 103 original designs. Curves distinguish Git branches from merges. Pull requests keep the live check indicators from Codex. Chat icons pair signal arcs with a waveform.
+- The `+` and `/` menus, dialogs, and keycaps share beveled edges. Ultra and Persistent have distinct color accents. Native macOS context menus stay unchanged.
 - The conversation timeline, summary panel, sidebar, scrollbars, and composer share the same beveled shapes and palette.
 - The theme respects the system Reduce Motion setting.
 
@@ -36,9 +37,9 @@ Click the model name in the popover and choose a model. Drag the slider to chang
 
 <img src="assets/launcher.png" width="72" alt="Noir Signal Grid launcher icon">
 
-[Download the universal macOS ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/Noir-Signal-Grid-Launcher-1.0.16-macOS-universal.zip) · [Source and build instructions](launcher/README.md)
+[Download the universal macOS ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/Noir-Signal-Grid-Launcher-1.0.17-macOS-universal.zip) · [Source and build instructions](launcher/README.md)
 
-Requires macOS 13 or later and a compatible Codex desktop app. The ZIP includes Apple silicon and Intel binaries, the v1.0.16 theme and automatic looping of the native new-chat logo. No separate theme installation or Node.js is required.
+Requires macOS 13 or later and a compatible Codex desktop app. The ZIP includes Apple silicon and Intel binaries, the v1.0.17 theme and automatic looping of the native new-chat logo. No separate theme installation or Node.js is required.
 
 1. Unzip and move `Codex 赛博朋克.app` to Applications. Drag it to the Dock.
 2. Open the new icon. If Codex is already running normally, save your work before accepting a restart.
@@ -48,9 +49,9 @@ The launcher exits after applying the theme. The desktop app keeps a debugging e
 
 ## Windows shortcut
 
-[Download the Windows ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.16/Noir-Signal-Grid-Launcher-1.0.16-Windows.zip) · [Checksum](https://github.com/KunLL/noir-signal-grid/releases/tag/v1.0.16) · [Build instructions](launcher/README.md#windows-打包--windows-build)
+[Download the Windows ZIP](https://github.com/KunLL/noir-signal-grid/releases/download/v1.0.17/Noir-Signal-Grid-Launcher-1.0.17-Windows.zip) · [Checksum](https://github.com/KunLL/noir-signal-grid/releases/tag/v1.0.17) · [Build instructions](launcher/README.md#windows-打包--windows-build)
 
-Requires the Microsoft Store edition of Codex. The ZIP includes x64 and ARM64 runtimes, the theme, and the CodexThemes switcher. Theme loading was verified with Codex `26.1215.5372.0` on Windows x64.
+Requires the Microsoft Store edition of Codex. The ZIP includes x64 and ARM64 runtimes, the theme, and the CodexThemes switcher. The launcher previously loaded the theme on Windows x64 with Codex `26.1215.5372.0`. The v1.0.17 archive passed file checks. A Windows launch test is still pending.
 
 1. Verify the SHA-256 on the release page, extract the ZIP and double-click `Install.cmd`.
 2. Fully quit any normally launched Codex session and double-click **Codex 赛博朋克** on the desktop. Click the shortcut again to bring the themed window forward.

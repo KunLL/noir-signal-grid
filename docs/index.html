@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
-<title>赛博朋克 · Noir Signal Grid 1.0.16 — 交互预览</title>
+<title>赛博朋克 · Noir Signal Grid 1.0.17 — 交互预览</title>
 <style>*{box-sizing:border-box}
 body{margin:0;color:var(--ct-text);background:var(--ct-canvas);font:14px/1.65 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
 button,textarea,input{font:inherit;color:inherit;border:none;padding:0;background:none;min-width:0}
@@ -4791,7 +4791,7 @@ main[data-app-shell-main-surface]:has([data-composer-placement="home"], [data-ho
 </head>
 <body>
 <header id="demo">
-  <div class="brand"><i class="slashes"></i><b>NOIR SIGNAL GRID</b><small>v1.0.16</small></div>
+  <div class="brand"><i class="slashes"></i><b>NOIR SIGNAL GRID</b><small>v1.0.17</small></div>
   <nav id="modes" aria-label="预览场景"></nav>
   <div class="row settings"><button id="activity" data-do="busy"></button><button class="square" data-do="motion" id="motion"></button><button class="square" data-do="gallery" aria-label="图标预览" title="图标预览  I" data-icon="more"></button><button class="square" data-do="guide" aria-label="预览指南" title="预览指南  ?" data-icon="help"></button><button class="square" data-do="clean" title="隐藏预览栏  H" aria-label="隐藏预览栏" data-icon="expand"></button></div>
 </header>
@@ -5853,7 +5853,7 @@ function metrics(){
 }
 function guide(){
  const colors=['#080b0e','#141a21','#33434b','#a4bac2','#e2edf0','#59e4f2','#76c9a9','#f9ed54','#ff5960']
- modal('赛博朋克 · Noir Signal Grid 1.0.16',
+ modal('赛博朋克 · Noir Signal Grid 1.0.17',
  '<div class="swatches">'+colors.map(c=>'<i style="background:'+c+'" title="'+c+'"></i>').join('')+'</div>'+
  '<p>离线交互预览使用发布版主题 CSS。会话、用量、审批和终端均为本地示例。建议用新版 Chrome 打开。</p>'+
  '<p>用顶部标签或数字键 1–7 切换场景。按 H 隐藏预览栏，按 Esc 关闭浮层。点击「工作中」可切换背景速度与密度。</p>'+
